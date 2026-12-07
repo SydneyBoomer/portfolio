@@ -1043,3 +1043,301 @@ footer p {
     }
 
 }
+
+
+/* =========================================================
+   INTERNSHIP PAGE
+========================================================= */
+
+/* Prevent the global section height from affecting this page */
+.internship-page section {
+    min-height: 0;
+}
+
+/* Remove inherited page header styling */
+.internship-page .page-header {
+    background: transparent;
+    height: auto;
+    min-height: 0;
+    padding: 0;
+    margin: 0;
+    box-shadow: none;
+}
+
+.internship-page .page-header::before,
+.internship-page .page-header::after {
+    display: none;
+}
+
+
+/* =========================================================
+   INTERNSHIP HERO
+========================================================= */
+
+.internship-hero {
+    background: var(--blue-light);
+    padding: 100px 8%;
+    text-align: center;
+}
+
+.internship-hero-content {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.internship-eyebrow {
+    color: var(--blue-dark);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.internship-hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 20px;
+    color: var(--charcoal);
+}
+
+.internship-hero p:not(.internship-eyebrow) {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--gray);
+}
+
+
+/* =========================================================
+   GENERAL INTERNSHIP SECTIONS
+========================================================= */
+
+.internship-section {
+    padding: 90px 8%;
+}
+
+.internship-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.internship-section h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    color: var(--charcoal);
+    margin-bottom: 20px;
+}
+
+.internship-section p {
+    color: var(--gray);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+
+/* =========================================================
+   INTERNSHIP OVERVIEW
+========================================================= */
+
+.internship-overview {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.internship-details {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.internship-detail {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    background: var(--cream);
+    padding: 22px;
+    border-radius: 8px;
+}
+
+.internship-detail-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    border-radius: 50%;
+    font-size: 1.2rem;
+}
+
+.internship-detail-label {
+    font-size: 0.7rem !important;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    color: var(--blue-dark) !important;
+    margin: 0 0 5px;
+}
+
+.internship-detail h3 {
+    font-size: 1rem;
+    color: var(--charcoal);
+    margin: 0;
+}
+
+
+/* =========================================================
+   INTERNSHIP WORK CARDS
+========================================================= */
+
+.internship-work {
+    background: var(--cream);
+}
+
+.internship-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.internship-heading p {
+    margin-top: 10px;
+}
+
+/* Card grid */
+
+.internship-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    align-items: start;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Individual cards */
+
+.internship-card {
+    background: var(--white);
+    padding: 25px 28px;
+    border-radius: 9px;
+    border: 1px solid var(--cream-dark);
+    align-self: start;
+    height: auto;
+    min-height: 0;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.internship-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(38, 50, 56, 0.08);
+}
+
+.internship-card-icon {
+    color: var(--blue-dark);
+    font-size: 1.6rem;
+    margin-bottom: 20px;
+}
+
+.internship-card h3 {
+    color: var(--charcoal);
+    font-size: 1.15rem;
+    margin: 0 0 12px;
+}
+
+.internship-card p {
+    font-size: 0.95rem;
+    margin: 0;
+    line-height: 1.7;
+}
+
+
+/* =========================================================
+   TOOLS & TECHNOLOGIES
+========================================================= */
+
+.internship-learning {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.internship-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.internship-tags span {
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    border: 1px solid var(--cream-dark);
+    border-radius: 5px;
+    padding: 11px 16px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   INTERNSHIP CLOSING SECTION
+========================================================= */
+
+.internship-takeaway {
+    background: var(--blue-light);
+    text-align: center;
+}
+
+.internship-takeaway .internship-container {
+    max-width: 800px;
+}
+
+
+/* =========================================================
+   INTERNSHIP RESPONSIVE DESIGN
+========================================================= */
+
+/* TABLET */
+
+@media (max-width: 850px) {
+
+    .internship-overview,
+    .internship-learning {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .internship-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 560px) {
+
+    .internship-hero {
+        padding: 80px 7%;
+    }
+
+    .internship-section {
+        padding: 70px 7%;
+    }
+
+    .internship-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .internship-card {
+        padding: 25px;
+    }
+
+    .internship-heading {
+        margin-bottom: 35px;
+    }
+
+}
